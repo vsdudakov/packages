@@ -1,0 +1,7 @@
+[kleene]
+name=kleene
+baseurl=https://vsdudakov.github.io/packages/rpm/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://vsdudakov.github.io/packages/kleene.asc
