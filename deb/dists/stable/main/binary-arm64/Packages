@@ -1,25 +1,5 @@
 Package: kleene
 Architecture: arm64
-Version: 1.0.32
-Priority: optional
-Section: devel
-Maintainer: vsdudakov <vsdudakov@users.noreply.github.com>
-Installed-Size: 63556
-Depends: libasound2t64 (>= 1.0.29) | libasound2 (>= 1.0.29), libc6 (>= 2.28), libgcc-s1 (>= 4.2), libstdc++6 (>= 10.2)
-Filename: pool/main/k/kleene/kleene_1.0.32_arm64.deb
-Size: 18230588
-MD5sum: 727c68eaa1952d740df50e45f76bcd77
-SHA1: 48da3462f19194738614aa447de44290092e5951
-SHA256: fd94337eaa91d598731a3f24cc2247cbe5d8d5107c9c8286a32798eafb10788c
-SHA512: 890a7f31abf100886c0e19137c0ae5fc1d19f495d0d552afe1fa3c3c8573d83b101c5feb824396065cfd7eea8a65463bb5c3a450b229ccebbe1819f6c6724206
-Homepage: https://github.com/vsdudakov/kleene
-Description: A coding agent in your terminal that also uses your browser
- kleene works with Claude Code, Codex or any OpenAI-compatible model, runs
- agents, skills and state-machine flows of your own, and is made for
- full-stack developers and 3D artists, with voice.
-
-Package: kleene
-Architecture: arm64
 Version: 1.0.33
 Priority: optional
 Section: devel
@@ -52,6 +32,26 @@ MD5sum: d379e6e099b26f8dd603899ebc7f9165
 SHA1: 3f2053400bf011792f8249557877eb0b07bcccec
 SHA256: e5e26482acc6cf14a7553d3c41342f71c1f579acd9c953d9a90a9bff2cf79f9c
 SHA512: 36e01014967838deb610b1768de0068b5d72dac879a25248597e64394bb59cad989d8fcfde6a9b4268f69bc3d46324ef91ee72493edfbb3f536df8b221ddbb67
+Homepage: https://github.com/vsdudakov/kleene
+Description: A coding agent in your terminal that also uses your browser
+ kleene works with Claude Code, Codex or any OpenAI-compatible model, runs
+ agents, skills and state-machine flows of your own, and is made for
+ full-stack developers and 3D artists, with voice.
+
+Package: kleene
+Architecture: arm64
+Version: 1.0.35
+Priority: optional
+Section: devel
+Maintainer: vsdudakov <vsdudakov@users.noreply.github.com>
+Installed-Size: 63656
+Depends: libasound2t64 (>= 1.0.29) | libasound2 (>= 1.0.29), libc6 (>= 2.28), libgcc-s1 (>= 4.2), libstdc++6 (>= 10.2)
+Filename: pool/main/k/kleene/kleene_1.0.35_arm64.deb
+Size: 18252996
+MD5sum: 5c7080dd7e168e6d51865412bb96ec3d
+SHA1: 83d82d8c9cbeea2e5da789d49dd7b22e50587269
+SHA256: 90f2841982da6e9d8f420a72d1c9afc8a9aa976d65d457d4d4bc1d11395aa354
+SHA512: 8efb4da98f4849434a5054a04e4468d5282590e61220923e48c5105ead8f37d6fa3a4104521d9482746f013dd3953a4967e179a94be117f81324e3fca12be859
 Homepage: https://github.com/vsdudakov/kleene
 Description: A coding agent in your terminal that also uses your browser
  kleene works with Claude Code, Codex or any OpenAI-compatible model, runs
