@@ -4,48 +4,48 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Tue, 29 Dec 2026 11:37:49 +0000
+Date: Tue, 29 Dec 2026 12:27:27 +0000
 Description: kleene: a coding agent in your terminal
 Label: kleene
 Origin: kleene
 Suite: stable
 MD5Sum:
- 7e7dd19743fb8eb39231dc59f83e8d7c              195 Release
- 2eb117fb86be0b6d2530f6961457d8a0             2901 main/binary-amd64/Packages
- 542ce11ba6fac5b5094799828afea032             1061 main/binary-amd64/Packages.gz
- cbe8b93ed8fd12e7546ca7936046d9de             2901 main/binary-arm64/Packages
- e6112ae4b0796301483d7d5df495a43f             1060 main/binary-arm64/Packages.gz
+ 9d11a6aac398bfed949d519edd9e5874              195 Release
+ 34ada2849eb2274439b86fb72b480392             2901 main/binary-amd64/Packages
+ bac7c77287aec500234cc2bdf3c532d1             1059 main/binary-amd64/Packages.gz
+ 814caf9c02c7a02041f75f261e35a44e             2901 main/binary-arm64/Packages
+ 3b99ac102cf90987ba7e6542caad9d08             1062 main/binary-arm64/Packages.gz
 SHA1:
- 55226759b1c5943c71f9de141113a5ff3e7c68b0              195 Release
- 42b1b13f25620fd225e34e89d12d89b26f1add0c             2901 main/binary-amd64/Packages
- 63d71f9e08a90a92bca1ec04c29d4a56d089903e             1061 main/binary-amd64/Packages.gz
- 96ebbaa494f0cd49c6fa51f6a2c6c2d0445819a1             2901 main/binary-arm64/Packages
- 7b59174eeebb75cea7f030cb213f4161f3c1bdb7             1060 main/binary-arm64/Packages.gz
+ da98a7137d9a4bd8732d03f5e6613469ec731f8c              195 Release
+ dcfad4e17b3eff81207845cc6ed9a5b2b8f73cfb             2901 main/binary-amd64/Packages
+ 1b78924c8df742e4bdc034853918c891bc6db320             1059 main/binary-amd64/Packages.gz
+ 0fb550a9db0196bf8d0cb3d2a6d03577663a09b4             2901 main/binary-arm64/Packages
+ 43eb804b39d03bed411988b70f670b1c192ec106             1062 main/binary-arm64/Packages.gz
 SHA256:
- 02763324e0d83e9bf4b11495d542d4a87e1ef91af6873f53d991bb58039ed198              195 Release
- d2153e4a5611e784786eb581e4bc599e79750a669a25ee8e32cd21e7d8582ea2             2901 main/binary-amd64/Packages
- 1a4bc4e9842d7bdee35643cce7bc530ae468dce9af3021fd1244c7315ebf81fa             1061 main/binary-amd64/Packages.gz
- 33532b276d32290fccc20ca22c9e7c87137511471e8ce3fba650d7a9c904b82c             2901 main/binary-arm64/Packages
- 967e80f55ed980eccbdef8c81a8a85dc3d0e2a2a3a46d734a8047ba50cd818e1             1060 main/binary-arm64/Packages.gz
+ 5797412481f16ac221ee9201ed7d8253d56a907dbf0b672788a1a12150225682              195 Release
+ de263ca0126805d684c95f811f7128aeb3826f6d3522dc9529e578114fc08af3             2901 main/binary-amd64/Packages
+ 45245af3329548cbd454aecb4f74094434a7503f1d6b13ffcea6662ae5f0a64f             1059 main/binary-amd64/Packages.gz
+ 129628b4d9f99ae9864430a55174d5d57f8f5152c99e5b2d147406a2bba714b7             2901 main/binary-arm64/Packages
+ 8f1c7d60db6b8540d300281bd82039e1992f5dd99ac0fca100d1cde203ffac49             1062 main/binary-arm64/Packages.gz
 SHA512:
- 80b6fe9dd9ad064b9d4e53c9f8510b951c0028d33362dd18fb417176fc20015d5a88eac46e304ed8179930506213f3dbcc7e26d5872039b3b8de93609d6337ad              195 Release
- 9712c4aea2982fc19f824be5543325513da824a6ff91750dca3411a2dccc17ca7b187bae70a314dccf907c7870785a6322f0b890ce2dca034252951dfe8adb80             2901 main/binary-amd64/Packages
- dba385bda6baff7cc509a5195e272553d9af5a9dac9d6bbd01a40c738b5337f6bd525b6191efc7ff2a860212ac93538eb9ce600bab50efdc8b723b846c6c0a7b             1061 main/binary-amd64/Packages.gz
- 6240aa32da9b832cb258037a974abbd64c176ecf1fd9129e247e4b620cb0689b95f1374cb2c61f26d6b37e68af6e5ea55472df1e6668a0d94469dabaa0e40a98             2901 main/binary-arm64/Packages
- c8fe434dc1542711aa3bb88d10caad19fa6ed651af6c7d19672a0bbd4fddce23a04fb314761879e182a69f14f48be3187fa526ad537dad61be1eae42d5deb2c1             1060 main/binary-arm64/Packages.gz
+ bdf73adffb12edd0ca3bd07fdbcaf8646c560ea711f32cd820fa40dbe9fb074cbc12d0e3a31193e7ca279d212ec1f81c53272884febbe2dce98ed60b90f83212              195 Release
+ 6112d826aa61c831d40059dca608630fb61b527b22d7d908afc117c09734a5d483d8c19a402b4a8e7d16d52653a88db45714ea730659d7bf53a1d3cc888c4999             2901 main/binary-amd64/Packages
+ a0f444807e777608066a62b67f04beae4fbdb197d508d83b8753aea87d3f8720c53a4c632434902414927d2ceb44021492cb0675dae12557d2fa09a01e79d114             1059 main/binary-amd64/Packages.gz
+ 52c9a78431f367fdd5a6b1f0ef9b2941baa544eb0ab3538c731b7517dc333c42ea901e5b8c057fe71c9587cfbe12e735bf79f22cb5875728fda72f65c1155f28             2901 main/binary-arm64/Packages
+ ee9c7ae79f2695b2c849446022a213276c76ebec8f9a195325cd5ebb2bec8a16d2f29ede8f44338f1d3295910fd1d005bb4b7e95ed91e02463b120fc5e2b1148             1062 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEStng/4I6y2aGVKcsJ0ryIDEwqbsFAmszm40ACgkQJ0ryIDEw
-qbvfXQ//VfgpSH3UnWuV6qvQGVBSNBYopwMv7wZSNOHsg0t3/+3VI9mHoUoMb0sb
-7jt/5CO3gpnjMdBiN8WMRXb58TWmvFrUYM29tWpn8Z281dX0Qr9k9VwzQoks75iD
-afPBGL9o/gxeKl3PX139x2YFiFPM97HffSvpb/fanMA1O2hcj/fD5Eld8XMOAYwF
-oCxDaiZIv6CR5heUyQ4t/hfs8vnLrn9ahpluZRy4IgbMyEwAoPTo2TfKtu7xWait
-QC9rBB4+dNYzaU19XmMcpIb0ys+udMjo1oxEvGmZLKVq+16trSuY/Yiz9JOalwwA
-9ayPcfJfk+oQuNiZqiljVBo5nGI9JTKGMpV+MHCp/vNFkZDVZ3Se7rzAe26maGNZ
-qS3FrO05ofgFS0CcR6p9jAXdb7l5uYZLur30/25BuJghEyDy1J8aqZ6OcDwsN571
-FOWVIZJGwobvwnQGI6UpPnhYR/WAKlRnt8+zxuE045r38UmG+3YwBDd9lZ/PboYE
-utqKXKKdOjz9SY97J392MVIdlQ57wKCwiPzDOFlTwwtLrKlxm8B/K0aHZFmGzO57
-Xhy1+PA0obvEzSZ4EYWTcEgWUd1uGc8l3fYg8C3H9J/11QO7g/xYrCf4lmkFSOSN
-sDZSJQ8QcX9urJ2rT0AYwygwKKndyyMq+RWG6U+X/VuPI+gJMIE=
-=TR31
+iQIzBAEBCgAdFiEEStng/4I6y2aGVKcsJ0ryIDEwqbsFAmszpy8ACgkQJ0ryIDEw
+qbs2LxAAlY8b2u28s6bOEzV0KnAixwbW05QTg8XjN2siMDJdReZp6i7Pjmz81rOh
+XiKBmhLJEB8uANhpIhlBLMhwH16zB9IPM/a+UaYzXtALIkh8o5Z8S1QBwRzDmi2d
+AsreBAd3SxE5v32zRKcAZFLR/X0+zx2P14SokPF435Gsx5Uyl/E+j5+NfbhJt849
+FTiKcONMgmdCeDoglQ/bSEhnFhWW5L1iHn95UuRKRgj5r7YzSuynSXnNIgC0pXAJ
+aDjMJaozqoCBNcpJZ8/ciePAN1QlEYbKk7X8JHagpbyh7zxIweaQfH0zt9LdVm8B
+b4uvPclYhETzoC+gCf59ambHJM2S2jrh/Nzd7nRltHoqWxERdX4jmDk/JrNhPvta
+oXtXm3jv8EROmIcCHpPUb1e0PKQGmSeQ/9cK5t5Da6axtlGezt7VzGdTz/qpOJWn
+1hujOzKI7/tiUTP9P+6fOWsjnPaebPgUk/raASKDETFkBBTRAUo022cEmkToMJcz
+eFuKxp2S1Q/aSrGuTKoLZ2Mo6Iy7vTNwiQRzzzddXXP/v0GxdsiovBQZLD/M26DJ
+uOYWwoofC/e6WxbFYocnbhEEmcOyeQSbMID40xe+5db9JFN0PbXaglsJNeq7q+Xb
+LO5CbN9uaqVdyQdUEDBC+i5BjorZ9x3BoMUD0nOkpycZ+9fLNzY=
+=n9+h
 -----END PGP SIGNATURE-----
